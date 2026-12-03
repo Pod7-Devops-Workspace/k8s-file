@@ -81,4 +81,4 @@ configMapGenerator:
 # Image tags - updated automatically by the ecommerce-final-project pipeline
 images:
   - name: 409415529627.dkr.ecr.us-west-2.amazonaws.com/ecomerce/opamp-server
-    newTag: "22"
+    newTag: "23"
